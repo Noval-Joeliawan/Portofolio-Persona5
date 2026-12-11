@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react';
 // dan menggunakan '/' jika di-deploy di Vercel / Netlify / Localhost.
 export default defineConfig({
   plugins: [react()],
-  base: process.env.GITHUB_ACTIONS ? '/Portofolio/' : '/',
+  base: '/',
   server: {
     port: 3000,
   },
